@@ -4,7 +4,8 @@ collection: publications
 category: preprints
 permalink: /publication/2026-05-11-sensebench
 date: 2026-05-11
-venue: "NeurIPS 26 Under Review"
+venue: "NeurIPS 26 poster"
+venue_includes_year: true
 link: "https://arxiv.org/abs/2605.10576"
 codeurl: "https://github.com/Zhong-Chenchen/SenseBench"
 short_title: "SenseBench"

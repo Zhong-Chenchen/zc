@@ -169,31 +169,31 @@ html {
 }
 
 .education-list {
+  display: grid;
+  gap: 0.65em 0.8em;
   margin-top: 0.6em;
   margin-bottom: 1.05em;
+
+  @include breakpoint($medium) {
+    grid-template-columns: max-content minmax(0, 1fr);
+    align-items: start;
+  }
 }
 
 .education-list__item {
   display: grid;
-  grid-template-columns: 8.6em 1fr;
-  gap: 0.8em;
-  margin-bottom: 0.65em;
-  align-items: start;
+  gap: 0.1em;
+
+  @include breakpoint($medium) {
+    display: contents;
+  }
 }
 
 .education-list__date {
   color: var(--global-text-color-light);
   font-weight: 700;
-  white-space: nowrap;
 }
 
 .education-list__text {
   min-width: 0;
-}
-
-@include breakpoint(max-width $medium) {
-  .education-list__item {
-    grid-template-columns: 1fr;
-    gap: 0.1em;
-  }
 }
