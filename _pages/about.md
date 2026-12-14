@@ -11,7 +11,8 @@ I am Chen Zhong (钟晨), currently pursuing an M.E. degree in Photogrammetry an
 
 📰 News
 ======
-* 2026-05: This academic homepage was initialized.
+* 2026-09-25: One paper accepted to NeurIPS 2026!
+* 2026-12-02: Three papers accepted to AAAI 2027!
 
 📚 Selected Publications
 ======
