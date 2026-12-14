@@ -17,7 +17,7 @@ redirect_from:
     <div class="home-socials">
       <a href="mailto:chen_zhong@whu.edu.cn" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
       <a href="https://github.com/{{ site.author.github }}" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-      <a href="{{ site.author.googlescholar }}" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
+      <a href="{{ site.author.googlescholar }}" aria-label="Google Scholar" title="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
     </div>
   </div>
   <div class="home-intro">

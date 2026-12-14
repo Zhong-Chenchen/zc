@@ -19,6 +19,8 @@
   .home-section, .home-hero { scroll-margin-top: 5.5rem; }
   .home-section { margin-bottom: 2.8rem; }
 }
+.home-hero > *, .paper-card > *, .paper-card__image, .paper-card__body, .home-intro { min-width: 0; }
+.main--single img { max-width: 100%; height: auto; }
 .home-hero { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 3rem; align-items: start; margin-bottom: 3rem; }
 .home-profile__photo { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 18px; border: 1px solid var(--global-border-color); box-shadow: 0 4px 15px color-mix(in srgb, var(--global-text-color) 12%, transparent); }
 .home-profile__name { font-size: 1.35rem; font-weight: 600; margin-top: .8rem; }
@@ -40,7 +42,7 @@
 .publication-heading { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; margin-bottom: 1rem; font-size: .9em; }
 .paper-card { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 1.6rem; border: 1px solid var(--global-border-color); border-radius: 12px; padding: 1.1rem; margin-bottom: 1.25rem; }
 .paper-card__image { position: relative; align-self: start; }
-.paper-card__image img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
+.paper-card__image img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #fff; padding: 4px; border-radius: 8px; }
 .paper-card__badge { position: absolute; left: .5rem; top: .5rem; padding: .2rem .5rem; border-radius: 5px; background: var(--global-bg-color); color: var(--global-text-color); font-size: .75rem; font-weight: 600; }
 .main--single .paper-card h2 { margin: 0 0 .4rem; line-height: 1.35; }
 .main--single .paper-card p { margin: 0 0 .45rem; }
