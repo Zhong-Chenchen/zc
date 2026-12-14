@@ -21,8 +21,8 @@ redirect_from:
     </div>
   </div>
   <div class="home-intro">
-    <p>I am Chen Zhong (钟晨), currently pursuing an M.E. degree in Photogrammetry and Remote Sensing at the State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing (LIESMARS), Wuhan University. I received my B.S. degree from the School of Electronic Information, Wuhan University, Wuhan, China, in 2025. I am a member of the EVA group, advised by Prof. Wei He. My research focuses on <strong>vision-language models</strong>, <strong>large language models</strong>, and <strong>remote sensing</strong>.</p>
-    <p><strong>🔍 My research focuses on:</strong></p>
+    <p>👋 Hi! I am Chen Zhong (钟晨), an M.E. student in Photogrammetry and Remote Sensing at LIESMARS, <a href="https://www.whu.edu.cn/">Wuhan University</a>, advised by <a href="https://prowdiy.github.io/weihe.github.io/">Prof. Wei He</a>.</p>
+    <p><strong>🔍 Research interests</strong></p>
     <ul class="research-list">
       <li><strong class="research-vlm">Vision-Language Models</strong> — efficient inference, visual-token pruning, training-free methods.</li>
       <li><strong class="research-rs">Remote Sensing</strong> — low-level visual perception, image quality assessment, diagnostic benchmarks.</li>
@@ -50,9 +50,20 @@ redirect_from:
 
 <section id="education" class="home-section">
   <h1>🎓 Education</h1>
-  <div class="education-list">
-    <div class="education-list__item"><div class="education-list__date">2025.09 – 2027(expected)</div><div class="education-list__text">M.S. student, State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing (LIESMARS), Wuhan University.</div></div>
-    <div class="education-list__item"><div class="education-list__date">2021.09 - 2025.06</div><div class="education-list__text">B.S., School of Electronic Information, Wuhan University.</div></div>
+  <div class="edu-card">
+    <div class="edu-card__logo">
+      <img src="{{ '/images/institutions/whu.webp' | relative_url }}" alt="Wuhan University" />
+    </div>
+    <div class="edu-card__body">
+      <h2 class="edu-card__school"><a href="https://www.whu.edu.cn/">Wuhan University <span>| 武汉大学</span></a></h2>
+      <div class="edu-card__degree">
+        <div class="edu-card__line"><strong>M.S. student in Photogrammetry and Remote Sensing</strong><span class="edu-card__date">2025.09 – 2027 (expected)</span></div>
+        <div class="edu-card__meta">LIESMARS · EVA Group · Advisor: <a href="https://prowdiy.github.io/weihe.github.io/">Prof. Wei He</a></div>
+      </div>
+      <div class="edu-card__degree">
+        <div class="edu-card__line"><strong>B.S., School of Electronic Information</strong><span class="edu-card__date">2021.09 – 2025.06</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
