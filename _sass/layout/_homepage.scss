@@ -52,7 +52,7 @@ html[data-theme="dark"] { --venue-purple: #7a5cd6; --venue-purple-text: #b9a7ff;
 .paper-card__badge { position: absolute; left: .45rem; top: .45rem; padding: .16rem .45rem; border-radius: 5px; background: var(--venue-purple); color: #fff; font-size: .7rem; font-weight: 600; box-shadow: 0 1px 4px rgba(0, 0, 0, .16); }
 .main--single .paper-card h2 { margin: 0 0 .32rem; line-height: 1.35; font-size: 1.06rem; }
 .main--single .paper-card p { margin: 0 0 .38rem; }
-.paper-card__authors, .paper-card__venue, .paper-card__abstract { font-size: .92em; line-height: 1.55; }
+.paper-card__authors, .paper-card__venue { font-size: .92em; line-height: 1.55; }
 .paper-card__venue { color: var(--venue-purple-text); }
 .paper-card__tags { display: flex; flex-wrap: wrap; gap: .3rem; margin: .42rem 0; }
 .paper-card__tags span { padding: .08rem .45rem; border-radius: 1rem; background: color-mix(in srgb, var(--global-link-color) 12%, var(--global-bg-color)); font-size: .72rem; }
