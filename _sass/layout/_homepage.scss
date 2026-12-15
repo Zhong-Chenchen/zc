@@ -43,14 +43,17 @@
 .news-timeline li::before { content: ''; position: absolute; left: -1.48rem; top: .65em; width: .5rem; height: .5rem; border-radius: 50%; background: var(--global-link-color); }
 .news-timeline time { color: var(--global-text-color-light); font-style: italic; white-space: nowrap; }
 
+:root { --venue-purple: #6b4fc4; --venue-purple-text: #5b3fb8; }
+html[data-theme="dark"] { --venue-purple: #7a5cd6; --venue-purple-text: #b9a7ff; }
 .publication-heading { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; margin-bottom: .85rem; font-size: .86em; }
 .paper-card { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 1.4rem; border: 1px solid var(--global-border-color); border-radius: 10px; padding: .95rem; margin-bottom: 1rem; background: color-mix(in srgb, var(--global-link-color) 2.5%, var(--global-bg-color)); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background-color .2s ease; }
 .paper-card__image { position: relative; align-self: start; }
 .paper-card__image img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #fff; padding: 3px; border-radius: 6px; }
-.paper-card__badge { position: absolute; left: .45rem; top: .45rem; padding: .16rem .45rem; border-radius: 5px; background: var(--global-bg-color); color: var(--global-text-color); font-size: .7rem; font-weight: 600; }
+.paper-card__badge { position: absolute; left: .45rem; top: .45rem; padding: .16rem .45rem; border-radius: 5px; background: var(--venue-purple); color: #fff; font-size: .7rem; font-weight: 600; box-shadow: 0 1px 4px rgba(0, 0, 0, .16); }
 .main--single .paper-card h2 { margin: 0 0 .32rem; line-height: 1.35; font-size: 1.06rem; }
 .main--single .paper-card p { margin: 0 0 .38rem; }
 .paper-card__authors, .paper-card__venue, .paper-card__abstract { font-size: .92em; line-height: 1.55; }
+.paper-card__venue { color: var(--venue-purple-text); }
 .paper-card__tags { display: flex; flex-wrap: wrap; gap: .3rem; margin: .42rem 0; }
 .paper-card__tags span { padding: .08rem .45rem; border-radius: 1rem; background: color-mix(in srgb, var(--global-link-color) 12%, var(--global-bg-color)); font-size: .72rem; }
 .paper-card__actions { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .45rem; }
@@ -76,6 +79,7 @@
 .edu-card__date { color: var(--global-text-color-light); font-size: .85rem; white-space: nowrap; }
 .edu-card__meta { margin-top: .12rem; color: var(--global-text-color-light); font-size: .86rem; line-height: 1.5; }
 .edu-card__meta a { color: var(--global-link-color); }
+.edu-card + .edu-card { margin-top: .85rem; }
 
 @media (hover: hover) and (pointer: fine) {
   .paper-card:hover, .edu-card:hover {
