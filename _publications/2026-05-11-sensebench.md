@@ -2,6 +2,7 @@
 title: "SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models"
 collection: publications
 category: preprints
+order: 3
 permalink: /publication/2026-05-11-sensebench
 date: 2026-05-11
 venue: "NeurIPS 26 poster"

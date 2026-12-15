@@ -21,7 +21,7 @@ redirect_from:
     </div>
   </div>
   <div class="home-intro">
-    <p>👋 Hi! I am Chen Zhong (钟晨), currently pursuing an M.S. degree at LIESMARS, <a href="https://www.whu.edu.cn/">Wuhan University</a>, advised by Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He</a>. 🎓 Previously, I received my B.S. degree in Electronic Information Engineering from the School of Electronic Information, Wuhan University in 2025.</p>
+    <p>👋 Hi! I am Chen Zhong (钟晨), currently pursuing an M.S. degree at LIESMARS, <a class="home-intro__plain-link" href="https://www.whu.edu.cn/">Wuhan University</a>, advised by Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He</a>. 🎓 Previously, I received my B.S. degree in Electronic Information Engineering from the School of Electronic Information, Wuhan University in 2025.</p>
     <p><strong>🔍 Research interests</strong></p>
     <ul class="research-list">
       <li><strong class="research-vlm">Vision-Language Models</strong> — efficient inference, visual-token pruning, training-free methods.</li>
@@ -45,7 +45,8 @@ redirect_from:
 <section id="publications" class="home-section">
   <h1>📚 Selected Publications</h1>
   <div class="publication-heading"><span><sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.</span><a href="{{ site.author.googlescholar }}">Full list on Google Scholar</a></div>
-  {% for post in site.publications reversed %}
+  {% assign publications = site.publications | sort: 'order' %}
+  {% for post in publications %}
     {% include publication-card.html post=post %}
   {% endfor %}
 </section>

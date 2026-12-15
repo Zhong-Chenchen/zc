@@ -24,6 +24,8 @@
 .main--single img { max-width: 100%; height: auto; }
 
 .home-hero { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 2.5rem; align-items: start; margin-bottom: 2.6rem; }
+.home-intro a.home-intro__plain-link { color: inherit; text-decoration: none; }
+.home-intro a.home-intro__plain-link:hover, .home-intro a.home-intro__plain-link:focus-visible { color: inherit; text-decoration: underline; }
 .home-profile__photo { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 16px; border: 1px solid var(--global-border-color); box-shadow: 0 4px 15px color-mix(in srgb, var(--global-text-color) 12%, transparent); }
 .home-profile__name { font-size: 1.22rem; font-weight: 600; margin-top: .7rem; }
 .home-profile__affiliation { color: var(--global-text-color-light); font-size: .88rem; line-height: 1.4; }
