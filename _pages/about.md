@@ -59,7 +59,7 @@ redirect_from:
     <div class="edu-card__body">
       <h2 class="edu-card__school"><a href="https://www.whu.edu.cn/">Wuhan University <span>| 武汉大学</span></a></h2>
       <div class="edu-card__degree">
-        <div class="edu-card__line"><strong>M.S. in Photogrammetry and Remote Sensing</strong><span class="edu-card__date">2025.09 – 2027 (expected)</span></div>
+        <div class="edu-card__line"><strong>M.S. in Surveying and Mapping Engineering</strong><span class="edu-card__date">2025.09 – 2027 (expected)</span></div>
         <div class="edu-card__meta">LIESMARS · EVA Group · Advisor: <a href="https://prowdiy.github.io/weihe.github.io/">Prof. Wei He</a></div>
       </div>
     </div>

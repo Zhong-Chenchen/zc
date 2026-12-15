@@ -65,19 +65,19 @@ html[data-theme="dark"] { --venue-purple: #7a5cd6; --venue-purple-text: #b9a7ff;
 .paper-card__citation summary.pub-btn { display: inline-block; }
 .main--single .paper-card__citation p { margin-top: .55rem; overflow-wrap: anywhere; font-size: .8rem; }
 
-.edu-card { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 1.5rem; align-items: center; border: 1px solid var(--global-border-color); border-radius: 10px; padding: 1rem 1.1rem; background: color-mix(in srgb, var(--global-link-color) 2.5%, var(--global-bg-color)); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background-color .2s ease; }
+.edu-card { --edu-muted: color-mix(in srgb, var(--global-text-color-light) 60%, var(--global-text-color)); display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 1.5rem; align-items: center; border: 1px solid var(--global-border-color); border-radius: 10px; padding: 1rem 1.1rem; background: color-mix(in srgb, var(--global-link-color) 2.5%, var(--global-bg-color)); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background-color .2s ease; }
 .edu-card__logo img { display: block; width: 100%; max-width: 190px; height: auto; }
 .edu-card__body { min-width: 0; }
 .main--single .edu-card h2.edu-card__school { margin: 0 0 .45rem; font-size: 1.05rem; line-height: 1.35; }
 .edu-card__school a { color: var(--global-text-color); text-decoration: none; }
 .edu-card__school a:hover { color: var(--global-link-color); }
-.edu-card__school span { color: var(--global-text-color-light); font-weight: 400; }
+.edu-card__school span { color: var(--edu-muted); font-weight: 400; }
 .edu-card__degree { padding-top: .42rem; }
 .edu-card__degree + .edu-card__degree { border-top: 1px solid var(--global-border-color); margin-top: .5rem; }
 .edu-card__line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; }
 .edu-card__line strong { font-size: .95rem; font-weight: 600; }
-.edu-card__date { color: var(--global-text-color-light); font-size: .85rem; white-space: nowrap; }
-.edu-card__meta { margin-top: .12rem; color: var(--global-text-color-light); font-size: .86rem; line-height: 1.5; }
+.edu-card__date { color: var(--edu-muted); font-size: .85rem; white-space: nowrap; }
+.edu-card__meta { margin-top: .12rem; color: var(--edu-muted); font-size: .86rem; line-height: 1.5; }
 .edu-card__meta a { color: var(--global-link-color); }
 .edu-card + .edu-card { margin-top: .85rem; }
 
