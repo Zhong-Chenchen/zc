@@ -9,9 +9,9 @@ redirect_from:
 ---
 
 <section id="about" class="home-hero">
-  <img class="home-profile__photo" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}" width="188" height="188" />
-  <div class="home-identity">
-    <h1>{{ site.author.name }} <span lang="zh-CN">钟晨</span></h1>
+  <h1>{{ site.author.name }} <span lang="zh-CN">钟晨</span></h1>
+  <div class="home-profile">
+    <img class="home-profile__photo" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}" width="188" height="188" />
     <div class="home-socials">
       <a href="mailto:{{ site.author.email }}" aria-label="Email" title="Email">
         <i class="fas fa-envelope" aria-hidden="true"></i>

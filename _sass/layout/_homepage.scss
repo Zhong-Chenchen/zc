@@ -1,27 +1,27 @@
 /* Shared page margins and reading colors, scoped to the homepage. */
 @mixin home-dark-colors {
   color-scheme: dark;
-  --global-bg-color: #171e22;
-  --global-text-color: #d9e3e1;
-  --global-text-color-light: #b3c3c4;
-  --global-border-color: #344648;
-  --global-link-color: #85d5c8;
-  --heading-color: #eff4f3;
-  --keyword-bg: #253638;
-  --home-card-bg: #1d282c;
-  --home-badge-bg: #196c64;
+  --global-bg-color: #101927;
+  --global-text-color: #dce5f4;
+  --global-text-color-light: #b4c3db;
+  --global-border-color: #314360;
+  --global-link-color: #94beff;
+  --heading-color: #f1f5ff;
+  --keyword-bg: #253958;
+  --home-card-bg: #182437;
+  --home-badge-bg: #2a58a6;
 }
 
 html.homepage {
   color-scheme: light;
   --global-bg-color: #fff;
-  --global-text-color: #344448;
-  --global-text-color-light: #5b6872;
-  --global-border-color: #dce4e3;
-  --global-link-color: #08675f;
-  --heading-color: #162729;
-  --keyword-bg: #eaf3f2;
-  --home-card-bg: #fafcfc;
+  --global-text-color: #334155;
+  --global-text-color-light: #54657d;
+  --global-border-color: #dce5f1;
+  --global-link-color: #2459b8;
+  --heading-color: #142747;
+  --keyword-bg: #e9f0fc;
+  --home-card-bg: #f9fbff;
   --home-badge-bg: var(--global-link-color);
   --display-font: Castoro, Georgia, serif;
   --page-gutter: 32px;
@@ -151,13 +151,15 @@ html.homepage {
 .home-hero {
   display: grid;
   grid-template-columns: 188px minmax(0, 1fr);
-  grid-template-areas: 'photo identity' 'photo bio';
-  gap: 6px 38px;
+  grid-template-areas: 'profile name' 'profile bio';
+  gap: 14px 38px;
   align-items: center;
   margin: 46px 0 42px;
 
+  .home-profile { grid-area: profile; }
+
   .home-profile__photo {
-    grid-area: photo;
+    display: block;
     width: 100%;
     height: auto;
     aspect-ratio: 1;
@@ -166,9 +168,8 @@ html.homepage {
     border-radius: 11px;
   }
 
-  .home-identity { grid-area: identity; }
-
   h1 {
+    grid-area: name;
     font: 400 46px/1.15 var(--display-font);
     letter-spacing: -1.3px;
   }
@@ -183,7 +184,8 @@ html.homepage {
 
   .home-socials {
     display: flex;
-    margin-left: -12px;
+    justify-content: center;
+    margin-top: 4px;
 
     a {
       display: grid;
@@ -325,7 +327,7 @@ html.homepage {
   @media (hover: hover) and (pointer: fine) {
     &:hover {
       border-color: color-mix(in srgb, var(--global-link-color) 38%, var(--global-border-color));
-      box-shadow: 0 6px 18px rgba(0, 40, 38, .08);
+      box-shadow: 0 6px 18px rgba(20, 39, 71, .08);
     }
   }
 }
@@ -453,13 +455,18 @@ html.homepage {
   }
 
   .home-hero {
-    grid-template-columns: clamp(72px, 21vw, 105px) minmax(0, 1fr);
-    grid-template-areas: 'photo identity' 'bio bio';
+    grid-template-columns: 132px minmax(0, 1fr);
+    grid-template-areas: 'profile name' 'bio bio';
     gap: 14px 18px;
     margin: 26px 0 30px;
 
+    .home-profile__photo {
+      width: clamp(96px, 28vw, 132px);
+      margin: 0 auto;
+    }
+
     h1 { font-size: clamp(27px, 8vw, 38px); letter-spacing: -.65px; }
-    h1 span { font-size: 17px; letter-spacing: 1px; margin-left: 2px; }
+    h1 span { font-size: 19px; letter-spacing: 1px; margin-left: 2px; }
   }
 
   .home-intro { line-height: 1.55; }
@@ -503,6 +510,13 @@ html.homepage {
   }
 
   .edu-card__logo { max-width: 158px; }
+}
+
+@media (max-width: 480px) {
+  .home-hero h1 span {
+    display: block;
+    margin: 6px 0 0;
+  }
 }
 
 @media (max-width: 365px) {
