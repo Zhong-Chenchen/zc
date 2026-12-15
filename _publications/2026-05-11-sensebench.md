@@ -5,7 +5,7 @@ category: preprints
 order: 3
 permalink: /publication/2026-05-11-sensebench
 date: 2026-05-11
-venue: "NeurIPS 26"
+venue: "NeurIPS 2026"
 venue_includes_year: true
 link: "https://arxiv.org/abs/2605.10576"
 codeurl: "https://github.com/Zhong-Chenchen/SenseBench"

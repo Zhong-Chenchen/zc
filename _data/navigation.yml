@@ -1,10 +1,12 @@
 main:
   - title: About
     url: /#about
+    mobile: true
   - title: News
     url: /#news
   - title: Publications
     url: /#publications
+    mobile: true
   - title: Education
     url: /#education
   - title: Honors

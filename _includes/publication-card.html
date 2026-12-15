@@ -1,18 +1,27 @@
 {% assign post = include.post %}
 <article class="paper-card">
-  <span class="paper-card__badge">{{ post.venue }}</span>
   <div class="paper-card__image">
     <img src="{{ post.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ post.title | escape }} illustration" loading="lazy" />
   </div>
   <div class="paper-card__body">
-    <h2><a href="{{ post.link }}">{{ post.title }}</a></h2>
+    <p class="paper-card__venue">{{ post.venue }}</p>
+    <h3><a href="{{ post.link }}">{{ post.title | escape }}</a></h3>
     <p class="paper-card__authors">{{ post.authors }}</p>
-    <p class="paper-card__venue"><em>{{ post.venue }}</em></p>
-    <div class="paper-card__tags">{% assign keywords = post.keywords | split: ',' %}{% for keyword in keywords limit:4 %}<span>{{ keyword | strip }}</span>{% endfor %}</div>
+    {% assign keywords = post.keywords | split: ',' %}
+    <div class="paper-card__tags">
+      {% for keyword in keywords limit:4 %}
+        <span>{{ keyword | strip | escape }}</span>
+      {% endfor %}
+    </div>
     <div class="paper-card__actions">
       <a class="pub-btn" href="{{ post.link }}"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
       {% if post.codeurl %}<a class="pub-btn" href="{{ post.codeurl }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>{% endif %}
-      {% if post.citation %}<details class="paper-card__citation"><summary class="pub-btn">Cite</summary><p>{{ post.citation }}</p></details>{% endif %}
+      {% if post.citation %}
+        <details class="paper-card__citation">
+          <summary class="pub-btn"><i class="fas fa-quote-right" aria-hidden="true"></i> Cite</summary>
+          <p>{{ post.citation }}</p>
+        </details>
+      {% endif %}
     </div>
   </div>
 </article>

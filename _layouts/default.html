@@ -3,9 +3,10 @@ layout: compress
 ---
 
 {% include base_path %}
+{% if page.url == '/' %}{% assign is_home = true %}{% endif %}
 
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js{% if is_home %} homepage{% endif %}"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -14,13 +15,17 @@ layout: compress
   <body>
 
     {% include browser-upgrade.html %}
-    {% include masthead.html %}
+    {% if is_home %}
+      {% include home-nav.html %}
+    {% else %}
+      {% include masthead.html %}
+    {% endif %}
 
     {{ content }}
 
     <div class="page__footer">
       <footer>
-        {% include footer/custom.html %}
+        {% unless is_home %}{% include footer/custom.html %}{% endunless %}
         {% include footer.html %}
       </footer>
     </div>

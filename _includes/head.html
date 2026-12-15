@@ -10,10 +10,16 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?{% if is_home %}family=Castoro&amp;{% endif %}family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  {% if is_home %}
+  try {
+    const theme = localStorage.getItem('theme');
+    if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+  } catch (error) { /* Use the system preference if storage is unavailable. */ }
+  {% endif %}
 </script>
 
 <!-- For all browsers -->
