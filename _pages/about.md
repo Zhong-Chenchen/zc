@@ -72,7 +72,7 @@ redirect_from:
       <h2 class="edu-card__school"><a href="https://www.whu.edu.cn/">Wuhan University <span>| 武汉大学</span></a></h2>
       <div class="edu-card__degree">
         <div class="edu-card__line"><strong>B.S. in Electronic Information Engineering</strong><span class="edu-card__date">2021.09 – 2025.06</span></div>
-        <div class="edu-card__meta">School of Electronic Information · Wuhan University</div>
+        <div class="edu-card__meta">School of Electronic Information</div>
       </div>
     </div>
   </div>
