@@ -246,12 +246,12 @@ html.homepage {
 }
 
 .page__content .news-timeline {
-  max-height: 108px;
+  max-height: var(--news-height, none);
   overflow-y: auto;
   margin: 11px 0 0;
   padding: 0 6px 0 0;
   list-style: none;
-  line-height: 24px;
+  line-height: 22px;
 
   &:focus-visible {
     outline: 2px solid var(--global-link-color);
@@ -277,14 +277,14 @@ html.homepage {
     gap: 12px;
     align-items: baseline;
     margin: 0;
-    padding: 6px 0 6px 20px;
+    padding: 4px 0 4px 20px;
     font-size: 15.5px;
 
     &::before {
       content: '';
       position: absolute;
       left: 4px;
-      top: 15px;
+      top: 12px;
       width: 6px;
       height: 6px;
       border-radius: 50%;
@@ -296,8 +296,8 @@ html.homepage {
       content: '';
       position: absolute;
       left: 6.5px;
-      top: 24px;
-      bottom: -12px;
+      top: 21px;
+      bottom: -9px;
       width: 1px;
       background: var(--global-border-color);
     }
@@ -482,7 +482,6 @@ html.homepage {
 
   .page__content .news-timeline {
     margin-top: 8px;
-    max-height: 120px;
     li {
       grid-template-columns: 64px minmax(0, 1fr);
       gap: 8px;

@@ -32,7 +32,7 @@ redirect_from:
 
 <section id="news" class="home-section">
   <div class="home-heading"><h2 id="news-title">News</h2></div>
-  <ol class="news-timeline" id="news-list" aria-labelledby="news-title" tabindex="0">
+  <ol class="news-timeline" id="news-list" aria-labelledby="news-title">
     <li><time datetime="2026-12">Dec 2026</time><span>Three papers accepted to <strong>AAAI&nbsp;2027</strong>!</span></li>
     <li><time datetime="2026-09">Sep 2026</time><span>One paper accepted to <strong>NeurIPS&nbsp;2026</strong>!</span></li>
     <li><time datetime="2026-05">May 2026</time><span>Awarded Global Runner-up in the <strong>CVPR 2026 MONTI Open Challenge</strong>.</span></li>

@@ -51,3 +51,16 @@ function highlightSection() {
 
 highlightSection();
 window.addEventListener('hashchange', highlightSection);
+
+// Keep four complete entries visible even when the text wraps on narrow screens.
+const newsList = document.getElementById('news-list');
+const newsLimit = 4;
+if (newsList.children.length > newsLimit) {
+  const latest = Array.from(newsList.children).slice(0, newsLimit);
+  const observer = new ResizeObserver(() => {
+    const height = latest.reduce((sum, item) => sum + item.offsetHeight, 0);
+    newsList.style.setProperty('--news-height', height + 'px');
+  });
+  latest.forEach(item => observer.observe(item));
+  newsList.tabIndex = 0;
+}
