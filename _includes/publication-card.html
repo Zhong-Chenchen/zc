@@ -1,12 +1,16 @@
 {% assign post = include.post %}
+{% assign venue = site.data.venues[post.venue] %}
 <article class="paper-card">
   <div class="paper-card__image">
     <img src="{{ post.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ post.title | escape }} illustration" loading="lazy" />
   </div>
   <div class="paper-card__body">
-    <p class="paper-card__venue">{{ post.venue }}</p>
+    {% if venue.badge %}
+      <span class="paper-card__badge" aria-hidden="true">{{ venue.badge | escape }}</span>
+    {% endif %}
     <h3><a href="{{ post.link }}">{{ post.title | escape }}</a></h3>
     <p class="paper-card__authors">{{ post.authors }}</p>
+    <p class="paper-card__venue">{{ venue.full_name | default: post.venue | escape }}</p>
     {% assign keywords = post.keywords | split: ',' %}
     <div class="paper-card__tags">
       {% for keyword in keywords limit:4 %}

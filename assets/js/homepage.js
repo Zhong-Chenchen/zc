@@ -51,18 +51,3 @@ function highlightSection() {
 
 highlightSection();
 window.addEventListener('hashchange', highlightSection);
-
-const newsButton = document.querySelector('.news-toggle');
-const earlierNews = document.querySelectorAll('#news-list li:nth-child(n+3)');
-
-function showAllNews(expanded) {
-  for (const item of earlierNews) item.hidden = !expanded;
-  newsButton.setAttribute('aria-expanded', String(expanded));
-  newsButton.querySelector('span').textContent = expanded ? 'Show less' : 'All news';
-}
-
-if (earlierNews.length) {
-  showAllNews(false);
-  newsButton.hidden = false;
-  newsButton.addEventListener('click', () => showAllNews(earlierNews[0].hidden));
-}

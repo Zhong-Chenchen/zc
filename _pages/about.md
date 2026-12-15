@@ -24,15 +24,10 @@ redirect_from:
 </section>
 
 <section id="news" class="home-section">
-  <div class="home-heading">
-    <h2>News</h2>
-    <button type="button" class="news-toggle" aria-controls="news-list" aria-expanded="false" hidden>
-      <span>All news</span><i class="fas fa-chevron-down" aria-hidden="true"></i>
-    </button>
-  </div>
-  <ol class="news-timeline" id="news-list">
-    <li><time datetime="2026-12">Dec 2026</time><span>Three papers accepted to <strong>AAAI 2027</strong>!</span></li>
-    <li><time datetime="2026-09">Sep 2026</time><span>One paper accepted to <strong>NeurIPS 2026</strong>!</span></li>
+  <div class="home-heading"><h2 id="news-title">News</h2></div>
+  <ol class="news-timeline" id="news-list" aria-labelledby="news-title" tabindex="0">
+    <li><time datetime="2026-12">Dec 2026</time><span>Three papers accepted to <strong>AAAI&nbsp;2027</strong>!</span></li>
+    <li><time datetime="2026-09">Sep 2026</time><span>One paper accepted to <strong>NeurIPS&nbsp;2026</strong>!</span></li>
     <li><time datetime="2026-05">May 2026</time><span>Awarded Global Runner-up in the <strong>CVPR 2026 MONTI Open Challenge</strong>.</span></li>
     <li><time datetime="2025-09">Sep 2025</time><span>Joined LIESMARS, Wuhan University as an M.S. student.</span></li>
   </ol>
@@ -62,6 +57,14 @@ redirect_from:
         <div class="edu-card__line"><strong>M.S. in Surveying and Mapping Engineering</strong><span class="edu-card__date">2025.09 – 2027 (expected)</span></div>
         <div class="edu-card__meta">LIESMARS · EVA Group · Advisor: Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He</a></div>
       </div>
+    </div>
+  </div>
+  <div class="edu-card">
+    <div class="edu-card__logo">
+      <img src="{{ '/images/institutions/whu.webp' | relative_url }}" alt="" loading="lazy" />
+    </div>
+    <div class="edu-card__body">
+      <h3 class="edu-card__school"><a href="https://www.whu.edu.cn/">Wuhan University <span lang="zh-CN">· 武汉大学</span></a></h3>
       <div class="edu-card__degree">
         <div class="edu-card__line"><strong>B.S. in Electronic Information Engineering</strong><span class="edu-card__date">2021.09 – 2025.06</span></div>
         <div class="edu-card__meta">School of Electronic Information</div>
