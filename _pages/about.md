@@ -35,8 +35,8 @@ redirect_from:
 <section id="news" class="home-section">
   <h1>📰 News</h1>
   <ol class="news-timeline">
-    <li><time datetime="2026-12-02">2026-12-02</time><span>📄 Three papers accepted to AAAI 2027!</span></li>
-    <li><time datetime="2026-09-25">2026-09-25</time><span>📄 One paper accepted to NeurIPS 2026!</span></li>
+    <li><time datetime="2026-12">2026-12</time><span>📄 Three papers accepted to AAAI 2027!</span></li>
+    <li><time datetime="2026-09">2026-09</time><span>📄 One paper accepted to NeurIPS 2026!</span></li>
     <li><time datetime="2026-05">2026-05</time><span>🏆 Awarded Global Runner-up in the CVPR 2026 MONTI Open Challenge.</span></li>
     <li><time datetime="2025-09">2025-09</time><span>🎓 Joined LIESMARS, Wuhan University as an M.S. student.</span></li>
   </ol>
