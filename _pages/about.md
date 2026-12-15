@@ -10,16 +10,23 @@ redirect_from:
 
 <section id="about" class="home-hero">
   <img class="home-profile__photo" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}" width="188" height="188" />
-  <h1>{{ site.author.name }} <span lang="zh-CN">钟晨</span></h1>
+  <div class="home-identity">
+    <h1>{{ site.author.name }} <span lang="zh-CN">钟晨</span></h1>
+    <div class="home-socials">
+      <a href="mailto:{{ site.author.email }}" aria-label="Email" title="Email">
+        <i class="fas fa-envelope" aria-hidden="true"></i>
+      </a>
+      <a href="https://github.com/{{ site.author.github }}" aria-label="GitHub" title="GitHub">
+        <i class="fab fa-github" aria-hidden="true"></i>
+      </a>
+      <a href="{{ site.author.googlescholar | escape }}" aria-label="Google Scholar" title="Google Scholar">
+        <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
   <div class="home-intro">
     <p>👋 Hi! I am Chen Zhong (钟晨), currently pursuing an M.S. degree at LIESMARS, <a class="home-intro__plain-link" href="https://www.whu.edu.cn/">Wuhan University</a>, advised by Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He</a>. Previously, I received my B.S. degree in Electronic Information Engineering from the School of Electronic Information, Wuhan University in 2025.</p>
     <p>I work on <strong>efficient vision-language models</strong> for <strong>remote sensing</strong>, from training-free visual token pruning to multimodal evaluation.</p>
-  </div>
-  <div class="home-socials">
-    <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
-    <a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-    <a href="{{ site.author.googlescholar | escape }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
-    <span>Open to research collaborations</span>
   </div>
 </section>
 
