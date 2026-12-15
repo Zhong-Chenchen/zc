@@ -25,7 +25,7 @@ redirect_from:
     <p><strong>🔍 Research interests</strong></p>
     <ul class="research-list">
       <li><strong class="research-vlm">Vision-Language Models</strong> — efficient inference, visual-token pruning, training-free methods.</li>
-      <li><strong class="research-rs">Remote Sensing</strong> — low-level visual perception, image quality assessment, diagnostic benchmarks.</li>
+      <li><strong class="research-rs">Remote Sensing</strong> — low-level visual perception, high-level visual interpretation.</li>
       <li><strong class="research-eval">Multimodal Evaluation</strong> — benchmark design and systematic evaluation of VLMs.</li>
     </ul>
     <aside class="home-callout"><strong>Open to research collaborations</strong><p>I am always happy to discuss research ideas on vision-language models, remote sensing, and efficient multimodal inference. Feel free to reach out by email.</p></aside>
