@@ -1,8 +1,8 @@
 {% assign post = include.post %}
 <article class="paper-card">
+  <span class="paper-card__badge">{{ post.venue }}</span>
   <div class="paper-card__image">
     <img src="{{ post.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ post.title | escape }} illustration" loading="lazy" />
-    <span class="paper-card__badge">{{ post.venue }}</span>
   </div>
   <div class="paper-card__body">
     <h2><a href="{{ post.link }}">{{ post.title }}</a></h2>

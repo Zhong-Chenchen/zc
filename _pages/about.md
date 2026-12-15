@@ -21,7 +21,7 @@ redirect_from:
     </div>
   </div>
   <div class="home-intro">
-    <p>👋 Hi! I am Chen Zhong (钟晨), currently pursuing an M.S. degree at LIESMARS, <a href="https://www.whu.edu.cn/">Wuhan University</a>, advised by <a href="https://prowdiy.github.io/weihe.github.io/">Prof. Wei He</a>. 🎓 Previously, I received my B.S. degree in Electronic Information Engineering from the School of Electronic Information, Wuhan University in 2025.</p>
+    <p>👋 Hi! I am Chen Zhong (钟晨), currently pursuing an M.S. degree at LIESMARS, <a href="https://www.whu.edu.cn/">Wuhan University</a>, advised by Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He</a>. 🎓 Previously, I received my B.S. degree in Electronic Information Engineering from the School of Electronic Information, Wuhan University in 2025.</p>
     <p><strong>🔍 Research interests</strong></p>
     <ul class="research-list">
       <li><strong class="research-vlm">Vision-Language Models</strong> — efficient inference, visual-token pruning, training-free methods.</li>
@@ -60,7 +60,7 @@ redirect_from:
       <h2 class="edu-card__school"><a href="https://www.whu.edu.cn/">Wuhan University <span>| 武汉大学</span></a></h2>
       <div class="edu-card__degree">
         <div class="edu-card__line"><strong>M.S. in Surveying and Mapping Engineering</strong><span class="edu-card__date">2025.09 – 2027 (expected)</span></div>
-        <div class="edu-card__meta">LIESMARS · EVA Group · Advisor: <a href="https://prowdiy.github.io/weihe.github.io/">Prof. Wei He</a></div>
+        <div class="edu-card__meta">LIESMARS · EVA Group · Advisor: Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He</a></div>
       </div>
     </div>
   </div>

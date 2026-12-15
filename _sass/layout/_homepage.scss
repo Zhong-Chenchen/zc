@@ -46,10 +46,10 @@
 :root { --venue-purple: #6b4fc4; --venue-purple-text: #5b3fb8; }
 html[data-theme="dark"] { --venue-purple: #7a5cd6; --venue-purple-text: #b9a7ff; }
 .publication-heading { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; margin-bottom: .85rem; font-size: .86em; }
-.paper-card { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 1.4rem; border: 1px solid var(--global-border-color); border-radius: 10px; padding: .95rem; margin-bottom: 1rem; background: color-mix(in srgb, var(--global-link-color) 2.5%, var(--global-bg-color)); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background-color .2s ease; }
-.paper-card__image { position: relative; align-self: start; }
+.paper-card { position: relative; display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 1.4rem; border: 1px solid var(--global-border-color); border-radius: 10px; padding: 2rem .95rem .95rem; margin-bottom: 1rem; background: color-mix(in srgb, var(--global-link-color) 2.5%, var(--global-bg-color)); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background-color .2s ease; }
+.paper-card__image { align-self: start; }
 .paper-card__image img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #fff; padding: 3px; border-radius: 6px; }
-.paper-card__badge { position: absolute; left: .45rem; top: .45rem; padding: .16rem .45rem; border-radius: 5px; background: var(--venue-purple); color: #fff; font-size: .7rem; font-weight: 600; box-shadow: 0 1px 4px rgba(0, 0, 0, .16); }
+.paper-card__badge { position: absolute; left: .65rem; top: .5rem; padding: .16rem .45rem; border-radius: 5px; background: var(--venue-purple); color: #fff; font-size: .7rem; font-weight: 600; box-shadow: 0 1px 4px rgba(0, 0, 0, .16); }
 .main--single .paper-card h2 { margin: 0 0 .32rem; line-height: 1.35; font-size: 1.06rem; }
 .main--single .paper-card p { margin: 0 0 .38rem; }
 .paper-card__authors, .paper-card__venue { font-size: .92em; line-height: 1.55; }
