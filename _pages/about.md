@@ -84,7 +84,7 @@ redirect_from:
   <div class="home-heading"><h2>Honors and Awards</h2></div>
   <ul>
     <li>2026 — Global Runner-up / Oral Presentation, CVPR 2026 MONTI Open Challenge.</li>
-    <li>2026 — National Silver Award, China International College Students' Innovation Competition.</li>
     <li>2025 — Outstanding Undergraduate Graduate, Wuhan University.</li>
+    <li>2024 — National Silver Award, China International College Students' Innovation Competition.</li>
   </ul>
 </section>
