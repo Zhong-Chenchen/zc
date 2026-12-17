@@ -9,6 +9,7 @@ venue: "NeurIPS 2026"
 venue_includes_year: true
 link: "https://arxiv.org/abs/2605.10576"
 codeurl: "https://github.com/Zhong-Chenchen/SenseBench"
+posterurl: "https://neurips.cc/media/neurips-2026/Slides/139610.pdf"
 short_title: "SenseBench"
 authors: "<strong>Chen Zhong</strong><sup>*</sup>, Xiao An<sup>*</sup>, Jiaxing Sun, Zihan Gui, Guangyi Yang, and Wei He<sup>†</sup>"
 citation: '<strong>Chen Zhong</strong>, Xiao An, Jiaxing Sun, Zihan Gui, Guangyi Yang, and Wei He. "SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models." <i>arXiv preprint arXiv:2605.10576</i>, 2026.'
