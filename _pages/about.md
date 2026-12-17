@@ -25,7 +25,7 @@ redirect_from:
     </div>
   </div>
   <div class="home-intro">
-    <p>👋 Hi! I am Chen Zhong (钟晨), currently pursuing an M.S. degree at LIESMARS, <a class="home-intro__plain-link" href="https://www.whu.edu.cn/">Wuhan University</a>, advised by Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He</a>. Previously, I received my B.S. degree in Electronic Information Engineering from the School of Electronic Information, Wuhan University in 2025.</p>
+    <p>👋 Hi there! I am Chen Zhong (钟晨), currently pursuing an M.S. degree in Surveying and Mapping Engineering at <a href="https://liesmars.whu.edu.cn/">LIESMARS</a>, <a href="https://www.whu.edu.cn/">Wuhan University</a>, under the supervision of Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He (贺威)</a>. Previously, I received my B.S. degree in Electronic Information Engineering from the School of Electronic Information at Wuhan University in 2025.</p>
     <p>I work on <strong>efficient vision-language models</strong> for <strong>remote sensing</strong>, from training-free visual token pruning to multimodal evaluation.</p>
   </div>
 </section>
