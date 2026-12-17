@@ -64,3 +64,21 @@ if (newsList.children.length > newsLimit) {
   latest.forEach(item => observer.observe(item));
   newsList.tabIndex = 0;
 }
+
+// The badge keeps the last published snapshot when the metrics branch is unavailable.
+const scholarBadge = document.querySelector('.scholar-badge');
+if (scholarBadge) {
+  fetch('https://raw.githubusercontent.com/Zhong-Chenchen/zc/scholar-metrics/_data/scholar.json', { cache: 'no-cache' })
+    .then(response => {
+      if (!response.ok) throw new Error('Scholar metrics unavailable');
+      return response.json();
+    })
+    .then(data => {
+      if (!Number.isSafeInteger(data.citations) || data.citations < 0 ||
+          typeof data.observed_on !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(data.observed_on)) return;
+      document.getElementById('scholar-citation-count').textContent = data.citations.toLocaleString('en-US');
+      scholarBadge.title = `Google Scholar citations recorded ${data.observed_on}`;
+      scholarBadge.setAttribute('aria-label', `Google Scholar citations: ${data.citations}, recorded ${data.observed_on}`);
+    })
+    .catch(() => { /* Preserve the last snapshot included with the site. */ });
+}

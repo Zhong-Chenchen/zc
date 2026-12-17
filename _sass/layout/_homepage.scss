@@ -222,6 +222,24 @@ html.homepage {
   p + p { margin-top: 10px; }
 }
 
+.home-intro .scholar-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 8px;
+  border: 1px solid var(--global-border-color);
+  border-radius: 999px;
+  background: var(--home-accent-bg);
+  color: var(--global-link-color);
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: nowrap;
+  vertical-align: baseline;
+
+  strong { color: inherit; font-weight: 700; }
+}
+
+
 .paper-card__actions {
   display: flex;
   flex-wrap: wrap;
