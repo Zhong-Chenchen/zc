@@ -155,12 +155,17 @@ html.homepage {
 .home-hero {
   display: grid;
   grid-template-columns: 188px minmax(0, 1fr);
-  grid-template-areas: 'profile name' 'profile bio';
+  grid-template-areas: 'profile bio';
   gap: 14px 38px;
-  align-items: center;
+  align-items: start;
   margin: 46px 0 42px;
 
-  .home-profile { grid-area: profile; }
+  .home-profile {
+    grid-area: profile;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
 
   .home-profile__photo {
     display: block;
@@ -173,16 +178,17 @@ html.homepage {
   }
 
   h1 {
-    grid-area: name;
-    font: 400 46px/1.15 var(--display-font);
-    letter-spacing: -1.3px;
+    font: 400 21px/1.25 var(--display-font);
+    letter-spacing: -.4px;
+    text-align: center;
+    white-space: nowrap;
   }
 
   h1 span {
-    margin-left: 5px;
-    font: 400 24px/1.15 'Songti SC', STSong, serif;
+    margin-left: 3px;
+    font: 400 16px/1.25 'Songti SC', STSong, serif;
     color: var(--global-text-color);
-    letter-spacing: 2px;
+    letter-spacing: 0;
     white-space: nowrap;
   }
 
@@ -430,9 +436,29 @@ html.homepage {
 
 #honors ul { margin: 16px 0 0; padding-left: 1.2em; }
 
+.service-list {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0 0;
+
+  > div {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  dt { font-weight: 600; color: var(--heading-color); }
+}
+
+html.homepage .page__content .service-list {
+  dt, dd { margin: 0; }
+  dd { font-size: 1em; }
+}
+
+
 @media (max-width: 960px) {
   .home-hero { grid-template-columns: 160px minmax(0, 1fr); column-gap: 28px; }
-  .home-hero h1 { font-size: 39px; }
+  .home-hero h1 { font-size: 20px; }
   .paper-card { grid-template-columns: 220px minmax(0, 1fr); gap: 20px; }
   .edu-card { grid-template-columns: 150px minmax(0, 1fr); gap: 20px; }
 }
@@ -459,21 +485,24 @@ html.homepage {
   }
 
   .home-hero {
-    grid-template-columns: 132px minmax(0, 1fr);
-    grid-template-areas: 'profile name' 'bio bio';
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'profile' 'bio';
     gap: 14px 18px;
     margin: 26px 0 30px;
+
+    .home-profile { justify-self: center; width: min(100%, 220px); }
 
     .home-profile__photo {
       width: clamp(96px, 28vw, 132px);
       margin: 0 auto;
     }
 
-    h1 { font-size: clamp(27px, 8vw, 38px); letter-spacing: -.65px; }
-    h1 span { font-size: 19px; letter-spacing: 1px; margin-left: 2px; }
+    h1 { font-size: 20px; }
+    h1 span { display: inline; font-size: 16px; }
   }
 
   .home-intro { line-height: 1.55; }
+  .service-list > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 
   .home-section + .home-section { margin-top: 28px; }
   .home-heading {
@@ -515,18 +544,9 @@ html.homepage {
   .edu-card__logo { max-width: 158px; }
 }
 
-@media (max-width: 480px) {
-  .home-hero h1 span {
-    display: block;
-    margin: 6px 0 0;
-  }
-}
-
 @media (max-width: 365px) {
   html.homepage { --page-gutter: 16px; }
   .home-hero { column-gap: 12px; }
-  .home-hero h1 { font-size: 25px; }
-  .home-hero h1 span { font-size: 15px; }
   .home-heading { font-size: 12px; }
   .home-heading h2 { font-size: 20px; }
 }

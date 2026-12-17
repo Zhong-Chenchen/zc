@@ -9,9 +9,9 @@ redirect_from:
 ---
 
 <section id="about" class="home-hero">
-  <h1>{{ site.author.name }} <span lang="zh-CN">钟晨</span></h1>
   <div class="home-profile">
     <img class="home-profile__photo" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}" width="188" height="188" />
+    <h1>{{ site.author.name }} <span lang="zh-CN">(钟晨)</span></h1>
     <div class="home-socials">
       <a href="mailto:{{ site.author.email }}" aria-label="Email" title="Email">
         <i class="fas fa-envelope" aria-hidden="true"></i>
@@ -87,4 +87,18 @@ redirect_from:
     <li>2025 — Outstanding Undergraduate Graduate, Wuhan University.</li>
     <li>2024 — National Silver Award, China International College Students' Innovation Competition.</li>
   </ul>
+</section>
+
+<section id="service" class="home-section">
+  <div class="home-heading"><h2>Service &amp; Teaching</h2></div>
+  <dl class="service-list">
+    <div>
+      <dt>Reviewer</dt>
+      <dd>IEEE Access; IEEE Transactions on Geoscience and Remote Sensing (TGRS); CVPR; NeurIPS; AAAI; ECCV.</dd>
+    </div>
+    <div>
+      <dt>Teaching Assistant</dt>
+      <dd>Communication Principles Laboratory (Undergraduate Course), Fall 2025.</dd>
+    </div>
+  </dl>
 </section>
