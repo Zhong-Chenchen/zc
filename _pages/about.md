@@ -55,6 +55,10 @@ redirect_from:
     <h2><span aria-hidden="true">📚</span> Selected Publications</h2>
     <a href="{{ site.author.googlescholar | escape }}"><span class="scholar-prefix">Full list on </span>Google Scholar <span aria-hidden="true">↗</span></a>
   </div>
+  <div class="publication-view" id="publication-view" role="group" aria-label="Publication display" hidden>
+    <button type="button" data-view="cards" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="6" height="6" rx="1"/><rect x="11.5" y="2.5" width="6" height="6" rx="1"/><rect x="2.5" y="11.5" width="6" height="6" rx="1"/><rect x="11.5" y="11.5" width="6" height="6" rx="1"/></svg> Cards</button>
+    <button type="button" data-view="list" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 4h1M2.5 10h1M2.5 16h1M7 4h10.5M7 10h10.5M7 16h10.5"/></svg> List</button>
+  </div>
   {% assign publications = site.publications | sort: 'order' %}
   {% for post in publications %}
     {% include publication-card.html post=post %}

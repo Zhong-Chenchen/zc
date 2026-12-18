@@ -52,6 +52,19 @@ function highlightSection() {
 highlightSection();
 window.addEventListener('hashchange', highlightSection);
 
+const publicationView = document.getElementById('publication-view');
+const publicationsSection = document.getElementById('publications');
+if (publicationView && publicationsSection) {
+  const viewButtons = publicationView.querySelectorAll('button[data-view]');
+  publicationView.addEventListener('click', event => {
+    const button = event.target.closest('button[data-view]');
+    if (!button || !publicationView.contains(button)) return;
+    publicationsSection.dataset.view = button.dataset.view;
+    viewButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  });
+  publicationView.hidden = false;
+}
+
 // Keep four complete entries visible even when the text wraps on narrow screens.
 const newsList = document.getElementById('news-list');
 const newsLimit = 4;
