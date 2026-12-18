@@ -463,16 +463,27 @@ html.homepage {
 /* Education and honors */
 .edu-card {
   grid-template-columns: 176px minmax(0, 1fr);
+  margin-top: 12px;
+  padding: 12px 18px;
 
   &__logo img { display: block; width: 100%; background: #fff; border-radius: 6px; padding: 5px; }
-  &__school span { color: var(--global-text-color-light); font-weight: 400; }
-  &__degree { margin-top: 8px; }
+  &__degree { margin-top: 3px; }
   &__line { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2px 14px; align-items: baseline; }
   &__date, &__meta { color: var(--global-text-color-light); font-size: 14px; }
   &__meta { margin-top: 3px; }
 }
 
-#honors ul { margin: 16px 0 0; padding-left: 1.2em; }
+html.homepage .page__content .honors-list {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+
+  li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; margin: 0; }
+  time, span { color: var(--global-text-color-light); }
+  span { display: block; font-size: 14px; }
+}
 
 .service-list {
   display: grid;
@@ -486,6 +497,7 @@ html.homepage {
   }
 
   dt { font-weight: 600; color: var(--heading-color); }
+  dd span { display: block; }
 }
 
 html.homepage .page__content .service-list {

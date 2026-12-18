@@ -69,7 +69,7 @@ redirect_from:
       <img src="{{ '/images/institutions/whu.webp' | relative_url }}" alt="" loading="lazy" />
     </div>
     <div class="edu-card__body">
-      <h3 class="edu-card__school"><a href="https://www.whu.edu.cn/">Wuhan University <span lang="zh-CN">· 武汉大学</span></a></h3>
+      <h3 class="edu-card__school"><a href="https://www.whu.edu.cn/">Wuhan University</a></h3>
       <div class="edu-card__degree">
         <div class="edu-card__line"><strong>M.S. in Surveying and Mapping Engineering</strong><span class="edu-card__date">2025.09 – 2027 (expected)</span></div>
         <div class="edu-card__meta">LIESMARS · EVA Group · Advisor: Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He</a></div>
@@ -81,7 +81,7 @@ redirect_from:
       <img src="{{ '/images/institutions/whu.webp' | relative_url }}" alt="" loading="lazy" />
     </div>
     <div class="edu-card__body">
-      <h3 class="edu-card__school"><a href="https://www.whu.edu.cn/">Wuhan University <span lang="zh-CN">· 武汉大学</span></a></h3>
+      <h3 class="edu-card__school"><a href="https://www.whu.edu.cn/">Wuhan University</a></h3>
       <div class="edu-card__degree">
         <div class="edu-card__line"><strong>B.S. in Electronic Information Engineering</strong><span class="edu-card__date">2021.09 – 2025.06</span></div>
         <div class="edu-card__meta">School of Electronic Information</div>
@@ -91,11 +91,11 @@ redirect_from:
 </section>
 
 <section id="honors" class="home-section">
-  <div class="home-heading"><h2><span aria-hidden="true">🏆</span> Honors and Awards</h2></div>
-  <ul>
-    <li>2026 — Global Runner-up / Oral Presentation, CVPR 2026 MONTI Open Challenge.</li>
-    <li>2025 — Outstanding Undergraduate Graduate, Wuhan University.</li>
-    <li>2024 — National Silver Award, China International College Students' Innovation Competition.</li>
+  <div class="home-heading"><h2><span aria-hidden="true">🏆</span> Honors &amp; Awards</h2></div>
+  <ul class="honors-list">
+    <li><time datetime="2026">2026</time><div><strong>Global Runner-up / Oral Presentation</strong><span>CVPR 2026 MONTI Open Challenge</span></div></li>
+    <li><time datetime="2025">2025</time><div><strong>Outstanding Undergraduate Graduate</strong><span>Wuhan University</span></div></li>
+    <li><time datetime="2024">2024</time><div><strong>National Silver Award</strong><span>China International College Students' Innovation Competition</span></div></li>
   </ul>
 </section>
 
@@ -104,7 +104,7 @@ redirect_from:
   <dl class="service-list">
     <div>
       <dt>Reviewer</dt>
-      <dd>IEEE Access; IEEE Transactions on Geoscience and Remote Sensing (TGRS); CVPR; NeurIPS; AAAI; ECCV.</dd>
+      <dd><span>Journals: IEEE Access; IEEE Transactions on Geoscience and Remote Sensing (TGRS).</span><span>Conferences: CVPR; NeurIPS; AAAI; ECCV.</span></dd>
     </div>
     <div>
       <dt>Teaching Assistant</dt>
