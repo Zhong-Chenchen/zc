@@ -381,10 +381,12 @@ html.homepage {
 }
 
 /* Publications */
+#publications .home-heading { align-items: center; }
+.publication-heading__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+
 html.homepage .publication-view {
   display: flex;
   justify-content: flex-end;
-  margin-top: 10px;
 
   button {
     display: inline-flex;
