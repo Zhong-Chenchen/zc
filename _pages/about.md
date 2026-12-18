@@ -29,9 +29,9 @@ redirect_from:
     <p>👋 Hi there! I am Chen Zhong (钟晨), currently pursuing an M.S. degree in Surveying and Mapping Engineering at <a href="https://liesmars.whu.edu.cn/">LIESMARS</a>, <a href="https://www.whu.edu.cn/">Wuhan University</a>, under the supervision of Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He (贺威)</a>. Previously, I received my B.S. degree in Electronic Information Engineering from the School of Electronic Information at Wuhan University in 2025. <a class="scholar-badge" href="{{ site.author.googlescholar | escape }}" aria-label="Google Scholar citations: {{ site.data.scholar.citations }}, recorded {{ site.data.scholar.observed_on }}" title="Google Scholar citations recorded {{ site.data.scholar.observed_on }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span>Citations</span><strong id="scholar-citation-count">{{ site.data.scholar.citations }}</strong></a></p>
     <p>🔍 My research interests include:</p>
     <ul class="home-intro__interests">
-      <li>Large-model dataset construction &amp; evaluation</li>
-      <li>Efficient inference for large models</li>
-      <li>Recursive self-evolution</li>
+      <li><strong class="interest-data">Datasets &amp; Evaluation:</strong> Dataset Construction, Benchmarking, Model Evaluation.</li>
+      <li><strong class="interest-efficiency">Efficient Inference:</strong> Visual Token Pruning, Training-Free Acceleration.</li>
+      <li><strong class="interest-evolution">Self-Evolving Systems:</strong> Recursive Self-Improvement, Iterative Adaptation.</li>
     </ul>
   </div>
 </section>

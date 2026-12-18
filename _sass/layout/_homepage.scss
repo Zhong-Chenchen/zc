@@ -12,6 +12,9 @@
   --home-card-border: #37414f;
   --keyword-bg: #2c3645;
   --home-badge-bg: #2a58a6;
+  --interest-data: #c7a2ff;
+  --interest-efficiency: #94beff;
+  --interest-evolution: #62d9aa;
 }
 
 html.homepage {
@@ -27,6 +30,9 @@ html.homepage {
   --home-card-border: #e5e7eb;
   --keyword-bg: #f1f3f6;
   --home-badge-bg: var(--global-link-color);
+  --interest-data: #7543b5;
+  --interest-efficiency: #2459b8;
+  --interest-evolution: #087a59;
   --display-font: Castoro, Georgia, serif;
   --page-gutter: 32px;
   --nav-height: 64px;
@@ -228,6 +234,9 @@ html.homepage {
   p + p { margin-top: 10px; }
   &__interests { margin: 5px 0 0; padding-left: 1.4em; }
   &__interests li + li { margin-top: 2px; }
+  &__interests .interest-data { color: var(--interest-data); }
+  &__interests .interest-efficiency { color: var(--interest-efficiency); }
+  &__interests .interest-evolution { color: var(--interest-evolution); }
 }
 
 .home-intro .scholar-badge {
