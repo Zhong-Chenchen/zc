@@ -164,7 +164,7 @@ html.homepage {
   grid-template-areas: 'profile bio';
   gap: 14px 38px;
   align-items: start;
-  margin: 46px 0 42px;
+  margin: 46px 0 20px;
 
   .home-profile {
     grid-area: profile;
@@ -298,6 +298,8 @@ html.homepage {
   padding: 0 6px 0 0;
   list-style: none;
   line-height: 22px;
+
+  a { white-space: nowrap; }
 
   &:focus-visible {
     outline: 2px solid var(--global-link-color);

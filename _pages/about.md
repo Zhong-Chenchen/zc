@@ -38,9 +38,13 @@ redirect_from:
 
 <section id="news" class="home-section">
   <div class="home-heading"><h2 id="news-title"><span aria-hidden="true">📰</span> News</h2></div>
+  {% assign dive = site.publications | where: 'short_title', 'DIVE' | first %}
+  {% assign cogvis = site.publications | where: 'short_title', 'CogVis' | first %}
+  {% assign quake = site.publications | where: 'short_title', 'QUAKE-CD' | first %}
+  {% assign sensebench = site.publications | where: 'short_title', 'SenseBench' | first %}
   <ol class="news-timeline" id="news-list" aria-labelledby="news-title">
-    <li><time datetime="2026-12">Dec 2026</time><span>Three papers accepted to <strong>AAAI&nbsp;2027</strong>!</span></li>
-    <li><time datetime="2026-09">Sep 2026</time><span>One paper accepted to <strong>NeurIPS&nbsp;2026</strong>!</span></li>
+    <li><time datetime="2026-12">Dec 2026</time><span><a href="{{ dive.link | escape }}">DIVE</a>, <a href="{{ cogvis.link | escape }}">CogVis</a>, and <a href="{{ quake.link | escape }}">QUAKE-CD</a> were accepted to <strong>AAAI&nbsp;2027</strong>!</span></li>
+    <li><time datetime="2026-09">Sep 2026</time><span><a href="{{ sensebench.link | escape }}">SenseBench</a> was accepted to <strong>NeurIPS&nbsp;2026</strong>!</span></li>
     <li><time datetime="2026-05">May 2026</time><span>I was awarded Global Runner-up in the <strong>CVPR 2026 MONTI Open Challenge</strong>.</span></li>
     <li><time datetime="2025-09">Sep 2025</time><span>I joined LIESMARS, Wuhan University as an M.S. student.</span></li>
   </ol>
