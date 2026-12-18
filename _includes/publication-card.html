@@ -4,11 +4,11 @@
   <div class="paper-card__image">
     {% assign default_alt = post.title | append: ' illustration' %}
     <img src="{{ post.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ post.header.teaser_alt | default: default_alt | escape }}" loading="lazy" />
-  </div>
-  <div class="paper-card__body">
     {% if venue.badge %}
       <span class="paper-card__badge" aria-hidden="true">{{ venue.badge | escape }}</span>
     {% endif %}
+  </div>
+  <div class="paper-card__body">
     <h3><a href="{{ post.link }}">{{ post.title | escape }}</a></h3>
     <p class="paper-card__authors">{{ post.authors }}</p>
     <p class="paper-card__venue">{{ venue.full_name | default: post.venue | escape }}</p>

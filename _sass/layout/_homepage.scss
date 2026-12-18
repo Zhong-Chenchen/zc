@@ -362,13 +362,14 @@ html.homepage {
 
 /* Publications */
 .paper-card {
-  position: relative;
   grid-template-columns: 300px minmax(0, 1fr);
+
+  &__image { position: relative; }
 
   &__badge {
     position: absolute;
-    top: 10px;
-    left: 10px;
+    top: 6px;
+    left: 6px;
     background: var(--home-badge-bg);
     color: #fff;
     border-radius: 5px;
@@ -381,6 +382,7 @@ html.homepage {
 
   @media (min-width: 761px) {
     &:has(.paper-card__badge) .paper-card__image { padding-top: 16px; }
+    &:has(.paper-card__badge) .paper-card__image img { transform: translateY(-8px) scale(1.08); }
   }
 
   &__image img {
@@ -390,7 +392,6 @@ html.homepage {
     object-fit: contain;
     background: #fff;
     border-radius: 6px;
-    padding: 4px;
   }
 
   .paper-card__venue {
@@ -550,11 +551,6 @@ html.homepage .page__content .service-list {
   }
 
   .paper-card {
-    &__badge {
-      position: static;
-      display: inline-block;
-      margin-bottom: 9px;
-    }
     &__image { order: 1; }
     &__actions a, &__actions summary { min-height: 44px; }
   }
