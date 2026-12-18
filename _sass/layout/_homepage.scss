@@ -7,6 +7,7 @@
   --global-border-color: #314360;
   --global-link-color: #94beff;
   --heading-color: #f1f5ff;
+  --publication-list-title: #b0cfff;
   --home-accent-bg: #253958;
   --home-card-bg: #1c2430;
   --home-card-border: #37414f;
@@ -25,6 +26,7 @@ html.homepage {
   --global-border-color: #dce5f1;
   --global-link-color: #2459b8;
   --heading-color: #142747;
+  --publication-list-title: #1d3b63;
   --home-accent-bg: #e9f0fc;
   --home-card-bg: #fcfcfd;
   --home-card-border: #e5e7eb;
@@ -503,7 +505,7 @@ html.homepage .paper-card h3 {
     box-shadow: none;
   }
   .paper-card__image, .paper-card__badge, .paper-card__tags { display: none; }
-  .paper-card h3 { color: color-mix(in srgb, var(--global-link-color) 70%, var(--heading-color)); font-size: 16px; }
+  .paper-card h3 { color: var(--publication-list-title); font-size: 16px; }
   .paper-card__authors { margin-top: 4px; }
   .paper-card__venue { margin-top: 2px; }
 }
