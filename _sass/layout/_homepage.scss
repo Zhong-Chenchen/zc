@@ -458,6 +458,11 @@ html.homepage {
   }
 }
 
+html.homepage .paper-card h3 {
+  color: color-mix(in srgb, var(--heading-color) 90%, var(--global-text-color-light));
+  font-size: 18.5px;
+}
+
 .page__content .publication-note { margin-top: 14px; font-size: 13px; }
 
 /* Education and honors */
@@ -590,6 +595,8 @@ html.homepage .page__content .service-list {
     &__image { order: 1; }
     &__actions a, &__actions summary { min-height: 44px; }
   }
+
+  html.homepage .paper-card h3 { font-size: 17px; }
 
   .edu-card__logo { max-width: 158px; }
 }
