@@ -384,6 +384,7 @@ html.homepage {
 .paper-card {
   position: relative;
   grid-template-columns: 300px minmax(0, 1fr);
+  padding-block: 14px;
 
   &__badge {
     position: absolute;
@@ -587,6 +588,8 @@ html.homepage .page__content .service-list {
   }
 
   .paper-card {
+    padding-block: 13px;
+
     &__badge {
       position: static;
       display: inline-block;
