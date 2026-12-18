@@ -26,18 +26,18 @@ redirect_from:
     </div>
   </div>
   <div class="home-intro">
-    <p>👋 Hi there! I am Chen Zhong (钟晨), currently pursuing an M.S. degree in Surveying and Mapping Engineering at <a href="https://liesmars.whu.edu.cn/">LIESMARS</a>, <a href="https://www.whu.edu.cn/">Wuhan University</a>, under the supervision of Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He (贺威)</a>. Previously, I received my B.S. degree in Electronic Information Engineering from the School of Electronic Information at Wuhan University in 2025. <a class="scholar-badge" href="{{ site.author.googlescholar | escape }}" aria-label="Google Scholar citations: {{ site.data.scholar.citations }}, recorded {{ site.data.scholar.observed_on }}" title="Google Scholar citations recorded {{ site.data.scholar.observed_on }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span>Citations</span><strong id="scholar-citation-count">{{ site.data.scholar.citations }}</strong></a></p>
-    <p>🔍 My research interests include:</p>
+    <p>👋 I'm Chen Zhong, an M.S. student at <a href="https://liesmars.whu.edu.cn/">LIESMARS</a>, <a href="https://www.whu.edu.cn/">Wuhan University</a>, advised by Prof. <a href="https://prowdiy.github.io/weihe.github.io/">Wei He</a>. I received my B.S. from Wuhan University in 2025. <a class="scholar-badge" href="{{ site.author.googlescholar | escape }}" aria-label="Google Scholar citations: {{ site.data.scholar.citations }}, recorded {{ site.data.scholar.observed_on }}" title="Google Scholar citations recorded {{ site.data.scholar.observed_on }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span>Citations</span><strong id="scholar-citation-count">{{ site.data.scholar.citations }}</strong></a></p>
+    <p>🔍 I'm interested in making vision-language models <strong>easier to evaluate, more efficient, and able to improve over time</strong>.</p>
     <ul class="home-intro__interests">
-      <li><strong class="interest-data">Datasets &amp; Evaluation:</strong> Dataset Construction, Benchmarking, Model Evaluation.</li>
-      <li><strong class="interest-efficiency">Efficient Inference:</strong> Visual Token Pruning, Training-Free Acceleration.</li>
-      <li><strong class="interest-evolution">Self-Evolving Systems:</strong> Recursive Self-Improvement, Iterative Adaptation.</li>
+      <li><strong class="interest-data">Datasets &amp; Evaluation:</strong> Building datasets and benchmarks to understand model capabilities.</li>
+      <li><strong class="interest-efficiency">Efficient Inference:</strong> Reducing visual tokens and inference costs.</li>
+      <li><strong class="interest-evolution">Self-Evolving Models:</strong> Exploring recursive improvement and adaptation.</li>
     </ul>
   </div>
 </section>
 
 <section id="news" class="home-section">
-  <div class="home-heading"><h2 id="news-title">News</h2></div>
+  <div class="home-heading"><h2 id="news-title"><span aria-hidden="true">📰</span> News</h2></div>
   <ol class="news-timeline" id="news-list" aria-labelledby="news-title">
     <li><time datetime="2026-12">Dec 2026</time><span>Three papers accepted to <strong>AAAI&nbsp;2027</strong>!</span></li>
     <li><time datetime="2026-09">Sep 2026</time><span>One paper accepted to <strong>NeurIPS&nbsp;2026</strong>!</span></li>
@@ -48,7 +48,7 @@ redirect_from:
 
 <section id="publications" class="home-section">
   <div class="home-heading">
-    <h2>Selected Publications</h2>
+    <h2><span aria-hidden="true">📚</span> Selected Publications</h2>
     <a href="{{ site.author.googlescholar | escape }}"><span class="scholar-prefix">Full list on </span>Google Scholar <span aria-hidden="true">↗</span></a>
   </div>
   {% assign publications = site.publications | sort: 'order' %}
@@ -59,7 +59,7 @@ redirect_from:
 </section>
 
 <section id="education" class="home-section">
-  <div class="home-heading"><h2>Education</h2></div>
+  <div class="home-heading"><h2><span aria-hidden="true">🎓</span> Education</h2></div>
   <div class="edu-card">
     <div class="edu-card__logo">
       <img src="{{ '/images/institutions/whu.webp' | relative_url }}" alt="" loading="lazy" />
@@ -87,7 +87,7 @@ redirect_from:
 </section>
 
 <section id="honors" class="home-section">
-  <div class="home-heading"><h2>Honors and Awards</h2></div>
+  <div class="home-heading"><h2><span aria-hidden="true">🏆</span> Honors and Awards</h2></div>
   <ul>
     <li>2026 — Global Runner-up / Oral Presentation, CVPR 2026 MONTI Open Challenge.</li>
     <li>2025 — Outstanding Undergraduate Graduate, Wuhan University.</li>
@@ -96,7 +96,7 @@ redirect_from:
 </section>
 
 <section id="service" class="home-section">
-  <div class="home-heading"><h2>Service &amp; Teaching</h2></div>
+  <div class="home-heading"><h2><span aria-hidden="true">🤝</span> Service &amp; Teaching</h2></div>
   <dl class="service-list">
     <div>
       <dt>Reviewer</dt>
