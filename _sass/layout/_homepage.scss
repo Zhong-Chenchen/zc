@@ -164,7 +164,7 @@ html.homepage {
     grid-area: profile;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 4px;
   }
 
   .home-profile__photo {
@@ -192,10 +192,16 @@ html.homepage {
     white-space: nowrap;
   }
 
+  .home-profile__affiliation {
+    color: var(--global-text-color-light);
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
   .home-socials {
     display: flex;
     justify-content: center;
-    margin-top: 4px;
 
     a {
       display: grid;
@@ -220,6 +226,8 @@ html.homepage {
 
   a.home-intro__plain-link { color: inherit; }
   p + p { margin-top: 10px; }
+  &__interests { margin: 5px 0 0; padding-left: 1.4em; }
+  &__interests li + li { margin-top: 2px; }
 }
 
 .home-intro .scholar-badge {
@@ -362,14 +370,13 @@ html.homepage {
 
 /* Publications */
 .paper-card {
+  position: relative;
   grid-template-columns: 300px minmax(0, 1fr);
-
-  &__image { position: relative; }
 
   &__badge {
     position: absolute;
-    top: 6px;
-    left: 6px;
+    top: 10px;
+    left: 10px;
     background: var(--home-badge-bg);
     color: #fff;
     border-radius: 5px;
@@ -382,7 +389,6 @@ html.homepage {
 
   @media (min-width: 761px) {
     &:has(.paper-card__badge) .paper-card__image { padding-top: 16px; }
-    &:has(.paper-card__badge) .paper-card__image img { transform: translateY(-8px) scale(1.08); }
   }
 
   &__image img {
@@ -392,6 +398,7 @@ html.homepage {
     object-fit: contain;
     background: #fff;
     border-radius: 6px;
+    padding: 4px;
   }
 
   .paper-card__venue {
@@ -551,6 +558,11 @@ html.homepage .page__content .service-list {
   }
 
   .paper-card {
+    &__badge {
+      position: static;
+      display: inline-block;
+      margin-bottom: 9px;
+    }
     &__image { order: 1; }
     &__actions a, &__actions summary { min-height: 44px; }
   }
