@@ -5,17 +5,17 @@
   --global-text-color: #dce5f4;
   --global-text-color-light: #b4c3db;
   --global-border-color: #314360;
-  --global-link-color: #94beff;
+  --global-link-color: #a7c2e6;
   --heading-color: #f1f5ff;
   --publication-list-title: #b0cfff;
   --home-accent-bg: #253958;
   --home-card-bg: #1c2430;
   --home-card-border: #37414f;
-  --keyword-bg: #2c3645;
-  --home-badge-bg: #2a58a6;
-  --interest-data: #c7a2ff;
-  --interest-efficiency: #94beff;
-  --interest-evolution: #62d9aa;
+  --keyword-bg: #273241;
+  --home-badge-bg: #365c8a;
+  --interest-data: #c3b0d2;
+  --interest-efficiency: #a7c2e6;
+  --interest-evolution: #95c5b9;
 }
 
 html.homepage {
@@ -24,17 +24,17 @@ html.homepage {
   --global-text-color: #334155;
   --global-text-color-light: #54657d;
   --global-border-color: #dce5f1;
-  --global-link-color: #2459b8;
+  --global-link-color: #365c8a;
   --heading-color: #142747;
   --publication-list-title: #1d3b63;
   --home-accent-bg: #e9f0fc;
   --home-card-bg: #fcfcfd;
   --home-card-border: #e5e7eb;
-  --keyword-bg: #f1f3f6;
+  --keyword-bg: #f6f7f9;
   --home-badge-bg: var(--global-link-color);
-  --interest-data: #7543b5;
-  --interest-efficiency: #2459b8;
-  --interest-evolution: #087a59;
+  --interest-data: #715a83;
+  --interest-efficiency: #385a85;
+  --interest-evolution: #426e67;
   --display-font: Castoro, Georgia, serif;
   --page-gutter: 32px;
   --nav-height: 64px;
@@ -454,7 +454,7 @@ html.homepage .publication-view {
 
   h3 { text-wrap: balance; }
   .paper-card__authors {
-    margin-top: 5px;
+    margin-top: 4px;
     font-size: 14px;
     color: var(--global-text-color-light);
     text-wrap: pretty;
@@ -464,7 +464,7 @@ html.homepage .publication-view {
     display: flex;
     flex-wrap: wrap;
     gap: 5px;
-    margin: 10px 0 6px;
+    margin: 11px 0 6px;
 
     span {
       padding: 2px 8px;
