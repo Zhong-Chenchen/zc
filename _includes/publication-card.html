@@ -3,7 +3,9 @@
 <article class="paper-card">
   <div class="paper-card__image">
     {% assign default_alt = post.title | append: ' illustration' %}
-    <img src="{{ post.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ post.header.teaser_alt | default: default_alt | escape }}" loading="lazy" />
+    <a class="paper-card__image-link" href="{{ post.header.teaser | prepend: '/images/' | relative_url }}" aria-label="Enlarge illustration for {{ post.title | escape }}">
+      <img src="{{ post.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ post.header.teaser_alt | default: default_alt | escape }}" loading="lazy" />
+    </a>
   </div>
   <div class="paper-card__body">
     {% if venue.badge %}
@@ -24,9 +26,16 @@
       {% if post.posterurl %}<a class="pub-btn" href="{{ post.posterurl | escape }}"><i class="fas fa-image" aria-hidden="true"></i> Poster</a>{% endif %}
       {% if post.projecturl %}<a class="pub-btn" href="{{ post.projecturl | escape }}"><i class="fas fa-globe" aria-hidden="true"></i> Project</a>{% endif %}
       {% if post.citation %}
+        <button type="button" class="pub-btn paper-card__open-citation" data-paper="{{ post.short_title | default: post.title | escape }}" aria-haspopup="dialog" aria-controls="publication-citation-dialog" hidden><i class="fas fa-quote-right" aria-hidden="true"></i> Cite</button>
         <details class="paper-card__citation">
           <summary class="pub-btn"><i class="fas fa-quote-right" aria-hidden="true"></i> Cite</summary>
-          <p>{{ post.citation }}</p>
+          <div class="paper-card__citation-content">
+            <p>{{ post.citation }}</p>
+            {% if post.bibtex %}
+              <div class="paper-card__bibtex-heading"><strong>BibTeX</strong><button type="button" class="paper-card__copy-bibtex" hidden>Copy</button><span class="paper-card__copy-status" role="status" aria-live="polite"></span></div>
+              <pre><code>{{ post.bibtex | escape }}</code></pre>
+            {% endif %}
+          </div>
         </details>
       {% endif %}
     </div>

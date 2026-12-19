@@ -268,7 +268,7 @@ html.homepage {
   font-size: 14px;
   font-weight: 600;
 
-  a, summary {
+  a, summary, button {
     display: inline-flex;
     align-items: center;
     gap: 7px;
@@ -433,6 +433,8 @@ html.homepage .publication-view {
     &:has(.paper-card__badge) .paper-card__image { padding-top: 16px; }
   }
 
+  &__image-link { display: block; cursor: zoom-in; }
+
   &__image img {
     display: block;
     width: 100%;
@@ -478,19 +480,81 @@ html.homepage .publication-view {
     summary { list-style: none; }
     summary::-webkit-details-marker { display: none; }
     &[open] { display: contents; }
-    .paper-card__actions & p {
+    &-content {
       width: 100%;
       margin-top: 6px;
       padding-left: 14px;
       border-left: 2px solid var(--global-border-color);
       font-weight: 400;
     }
+    &-content p { margin: 0; }
+    &-content pre {
+      margin: 6px 0 0;
+      padding: 10px 12px;
+      border-radius: 6px;
+      background: var(--keyword-bg);
+      color: var(--global-text-color);
+      font-size: 12px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    &-content pre code { color: inherit; background: transparent; }
   }
+
+  &__bibtex-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  &__copy-status { color: var(--global-text-color-light); font-size: 12px; }
 }
+
+html.homepage .paper-card__copy-bibtex { font-size: 13px; font-weight: 600; }
 
 html.homepage .paper-card h3 {
   color: color-mix(in srgb, var(--heading-color) 90%, var(--global-text-color-light));
-  font-size: 18.5px;
+  font-size: 17.5px;
+}
+
+html.homepage .publication-image-dialog {
+  position: fixed;
+  width: fit-content;
+  max-width: min(96vw, 1280px);
+  max-height: 92vh;
+  padding: 46px 12px 12px;
+  border: 1px solid var(--global-border-color);
+  border-radius: 10px;
+  background: var(--home-card-bg);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, .25);
+
+  &::backdrop { background: rgba(15, 23, 42, .72); }
+  img { display: block; max-width: 100%; max-height: calc(92vh - 58px); object-fit: contain; background: #fff; }
+  .publication-image-dialog__close { position: absolute; top: 6px; right: 10px; width: 36px; height: 36px; color: var(--global-text-color); font-size: 28px; line-height: 1; }
+}
+
+html.homepage .publication-citation-dialog {
+  position: fixed;
+  width: min(680px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  max-height: 90vh;
+  overflow: auto;
+  padding: 0;
+  border: 1px solid var(--global-border-color);
+  border-radius: 10px;
+  background: var(--home-card-bg);
+  color: var(--global-text-color);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, .25);
+
+  &::backdrop { background: rgba(15, 23, 42, .6); }
+  &__header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 18px 20px 14px; border-bottom: 1px solid var(--global-border-color); }
+  &__header h2 { font-family: inherit; font-size: 18px; font-weight: 600; line-height: 1.3; }
+  &__header p { margin-top: 3px; color: var(--global-text-color-light); font-size: 13px; }
+  &__close { flex: 0 0 32px; width: 32px; height: 32px; color: var(--global-text-color-light); font-size: 27px; line-height: 1; }
+  &__formats { display: flex; gap: 4px; margin: 14px 20px 0; padding: 4px; border-radius: 7px; background: var(--keyword-bg); }
+  &__formats button { flex: 1; padding: 6px 10px; border-radius: 5px; color: var(--global-text-color-light); font-size: 13px; font-weight: 600; }
+  &__formats button[aria-pressed="true"] { background: var(--home-card-bg); color: var(--global-link-color); box-shadow: 0 1px 3px rgba(15, 23, 42, .12); }
+  pre { margin: 14px 20px 0; padding: 14px; max-height: 45vh; overflow: auto; border-radius: 6px; background: var(--keyword-bg); color: var(--global-text-color); font-size: 12px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+  pre code { color: inherit; background: transparent; }
+  &__footer { display: flex; justify-content: flex-end; align-items: center; gap: 12px; padding: 14px 20px 18px; }
+  &__footer span { color: var(--global-text-color-light); font-size: 12px; }
+  &__footer .publication-citation-dialog__copy { padding: 7px 18px; border-radius: 6px; background: var(--home-badge-bg); color: #fff; font-size: 13px; font-weight: 600; }
 }
 
 #publications[data-view="list"] {
@@ -645,7 +709,7 @@ html.homepage .page__content .service-list {
     &__actions a, &__actions summary { min-height: 44px; }
   }
 
-  html.homepage .paper-card h3 { font-size: 17px; }
+  html.homepage .paper-card h3 { font-size: 16.5px; }
 
   .edu-card__logo { max-width: 158px; }
 }

@@ -65,6 +65,98 @@ if (publicationView && publicationsSection) {
   publicationView.hidden = false;
 }
 
+const imageDialog = document.getElementById('publication-image-dialog');
+if (publicationsSection && imageDialog && typeof imageDialog.showModal === 'function') {
+  const dialogImage = imageDialog.querySelector('img');
+  publicationsSection.querySelectorAll('.paper-card__image-link').forEach(link => link.setAttribute('aria-haspopup', 'dialog'));
+  publicationsSection.addEventListener('click', event => {
+    const imageLink = event.target.closest('.paper-card__image-link');
+    if (!imageLink || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const thumbnail = imageLink.querySelector('img');
+    dialogImage.src = imageLink.href;
+    dialogImage.alt = thumbnail.alt;
+    imageDialog.setAttribute('aria-label', imageLink.getAttribute('aria-label'));
+    if (!imageDialog.open) imageDialog.showModal();
+  });
+  imageDialog.querySelector('.publication-image-dialog__close').addEventListener('click', () => imageDialog.close());
+  imageDialog.addEventListener('click', event => {
+    if (event.target === imageDialog) imageDialog.close();
+  });
+  imageDialog.addEventListener('close', () => dialogImage.removeAttribute('src'));
+}
+
+function copyWithSelection(text) {
+  const previousFocus = document.activeElement;
+  const field = document.createElement('textarea');
+  field.value = text;
+  field.readOnly = true;
+  field.style.cssText = 'position:fixed;left:-9999px;top:0';
+  const activeDialog = document.querySelector('dialog[open]');
+  (activeDialog || document.body).append(field);
+  field.select();
+  let copied = false;
+  try { copied = document.execCommand('copy'); } catch (error) { /* Show manual-copy guidance below. */ }
+  field.remove();
+  if (previousFocus) previousFocus.focus();
+  return copied;
+}
+
+async function copyCitationText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    try { await navigator.clipboard.writeText(text); return true; } catch (error) { /* Try the selection fallback. */ }
+  }
+  return copyWithSelection(text);
+}
+
+const citationDialog = document.getElementById('publication-citation-dialog');
+if (publicationsSection && citationDialog && typeof citationDialog.showModal === 'function') {
+  const formatButtons = citationDialog.querySelectorAll('button[data-citation-format]');
+  const code = citationDialog.querySelector('pre code');
+  const status = citationDialog.querySelector('[role="status"]');
+  let citationValues = {};
+
+  function setCitationFormat(format) {
+    code.textContent = citationValues[format] || '';
+    formatButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.citationFormat === format)));
+    status.textContent = '';
+  }
+
+  publicationsSection.querySelectorAll('.paper-card__open-citation').forEach(button => {
+    button.nextElementSibling.hidden = true;
+    button.hidden = false;
+  });
+  publicationsSection.addEventListener('click', event => {
+    const button = event.target.closest('.paper-card__open-citation');
+    if (!button) return;
+    const content = button.nextElementSibling.querySelector('.paper-card__citation-content');
+    const bibtex = content.querySelector('pre code');
+    citationValues = { bibtex: bibtex ? bibtex.textContent : '', formatted: content.querySelector('p').textContent.trim() };
+    citationDialog.querySelector('#citation-dialog-paper').textContent = button.dataset.paper;
+    citationDialog.querySelector('[data-citation-format="bibtex"]').hidden = !bibtex;
+    setCitationFormat(bibtex ? 'bibtex' : 'formatted');
+    if (!citationDialog.open) citationDialog.showModal();
+  });
+  formatButtons.forEach(button => button.addEventListener('click', () => setCitationFormat(button.dataset.citationFormat)));
+  citationDialog.querySelector('.publication-citation-dialog__copy').addEventListener('click', async () => {
+    const copied = await copyCitationText(code.textContent);
+    status.textContent = copied ? 'Copied!' : 'Select and copy the text above.';
+  });
+  citationDialog.querySelector('.publication-citation-dialog__close').addEventListener('click', () => citationDialog.close());
+  citationDialog.addEventListener('click', event => {
+    if (event.target === citationDialog) citationDialog.close();
+  });
+} else if (publicationsSection) {
+  publicationsSection.querySelectorAll('.paper-card__copy-bibtex').forEach(button => { button.hidden = false; });
+  publicationsSection.addEventListener('click', async event => {
+    const button = event.target.closest('.paper-card__copy-bibtex');
+    if (!button) return;
+    const content = button.closest('.paper-card__citation-content');
+    const copied = await copyCitationText(content.querySelector('pre code').textContent);
+    content.querySelector('.paper-card__copy-status').textContent = copied ? 'Copied!' : 'Select and copy the BibTeX below.';
+  });
+}
+
 // Keep four complete entries visible even when the text wraps on narrow screens.
 const newsList = document.getElementById('news-list');
 const newsLimit = 4;

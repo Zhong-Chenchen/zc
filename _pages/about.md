@@ -66,6 +66,24 @@ redirect_from:
     {% include publication-card.html post=post %}
   {% endfor %}
   <p class="publication-note"><sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.</p>
+
+<dialog class="publication-image-dialog" id="publication-image-dialog" aria-label="Publication illustration">
+  <button type="button" class="publication-image-dialog__close" aria-label="Close image">×</button>
+  <img alt="" />
+</dialog>
+
+<dialog class="publication-citation-dialog" id="publication-citation-dialog" aria-labelledby="citation-dialog-heading" aria-describedby="citation-dialog-paper">
+  <div class="publication-citation-dialog__header">
+    <div><h2 id="citation-dialog-heading">Citation</h2><p id="citation-dialog-paper"></p></div>
+    <button type="button" class="publication-citation-dialog__close" aria-label="Close citation">×</button>
+  </div>
+  <div class="publication-citation-dialog__formats" role="group" aria-label="Citation format">
+    <button type="button" data-citation-format="bibtex" aria-pressed="true">BibTeX</button>
+    <button type="button" data-citation-format="formatted" aria-pressed="false">Citation</button>
+  </div>
+  <pre><code></code></pre>
+  <div class="publication-citation-dialog__footer"><span role="status" aria-live="polite"></span><button type="button" class="publication-citation-dialog__copy">Copy</button></div>
+</dialog>
 </section>
 
 <section id="education" class="home-section">
