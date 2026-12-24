@@ -5,11 +5,20 @@ from html.parser import HTMLParser
 import json
 import os
 from urllib.parse import urlencode
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 SCHOLAR_ID = 'BdKBMBgAAAAJ'
 BRANCH = 'scholar-metrics'
 DATA_PATH = '_data/scholar.json'
+SCHOLAR_URL = 'https://scholar.google.com/citations?' + urlencode({'user': SCHOLAR_ID, 'hl': 'en'})
+ARCHIVE_URL = 'https://web.archive.org/save/' + SCHOLAR_URL
+REQUEST_HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 '
+                  '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'Accept-Language': 'en-US,en;q=0.9',
+}
 
 
 class ScholarParser(HTMLParser):
@@ -57,12 +66,18 @@ def parse_citations(html):
     return int(count)
 
 
+def fetch_html(url, timeout=30):
+    request = Request(url, headers=REQUEST_HEADERS)
+    with urlopen(request, timeout=timeout) as response:
+        return response.read().decode('utf-8', errors='replace')
+
+
 def fetch_scholar():
-    query = urlencode({'user': SCHOLAR_ID, 'hl': 'en'})
-    request = Request('https://scholar.google.com/citations?' + query,
-                      headers={'User-Agent': 'Mozilla/5.0 (compatible; academic homepage metrics)'})
-    with urlopen(request, timeout=30) as response:
-        return parse_citations(response.read().decode('utf-8'))
+    try:
+        return parse_citations(fetch_html(SCHOLAR_URL))
+    except (HTTPError, URLError, ValueError) as error:
+        print(f'Google Scholar request failed ({error}); using Internet Archive')
+    return parse_citations(fetch_html(ARCHIVE_URL, timeout=60))
 
 
 def github_request(url, token, payload=None):
